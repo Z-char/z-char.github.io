@@ -1,0 +1,2 @@
+cryptography>=43,<47
+mistune>=3.1,<4

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Shell Blog</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./">~/blog</a><span>notes, experiments &amp; things worth keeping.</span></header>
+<main id="terminal" aria-label="Blog terminal">
+<div id="output" aria-live="polite">
+  <section class="startup" aria-label="About the author">
+    <h1>Charlie</h1>
+    <p class="startup-affiliation">Computer Engineering · <a href="https://uwaterloo.ca/">University of Waterloo</a></p>
+    <p class="startup-interests">Operating Systems · Systems Programming</p>
+    <p>I'm a Computer Engineering student at the University of Waterloo. I have worked on real-time operating systems (RTOS) and enjoy understanding how software works at the system level.</p>
+    <p>This is where I keep my notes, experiments, and things worth remembering.</p>
+    <p class="startup-hint">This page is also a shell.<br>
+      Try: <kbd>help</kbd> · <kbd>ls</kbd> · <kbd>less about.md</kbd>
+    </p>
+  </section>
+</div>
+<form id="command-form" autocomplete="off"><label for="command" id="prompt">guest@blog:/ $</label><input id="command" type="text" autocapitalize="off" spellcheck="false" aria-label="Shell command" disabled></form>
+</main>
+<section id="pager" hidden aria-label="Article pager">
+  <div id="pager-viewport" tabindex="0" aria-label="Article reading area"><article id="pager-article" class="article"></article></div>
+  <div class="pager-bar">
+    <div class="pager-info"><span id="pager-path"></span><span id="pager-position"></span></div>
+    <form id="pager-search-form" hidden autocomplete="off"><label for="pager-query">/</label><input id="pager-query" type="search" aria-label="Search article" spellcheck="false"><button type="submit">Find</button></form>
+    <div id="pager-status" role="status"></div>
+    <div class="pager-controls"><span class="pager-hints">j/k scroll · Space/b page · g/G start/end</span><button type="button" data-pager-action="search">/ Search</button><button type="button" data-pager-action="prevMatch">N Prev</button><button type="button" data-pager-action="nextMatch">n Next</button><button type="button" data-pager-action="close">q Quit</button></div>
+  </div>
+</section>
+<footer><span>Inspired by <a href="https://jiangyy.github.io/">jyy</a>.</span><span>Type <kbd>help</kbd> to explore.</span></footer>
+</body>
+</html>
